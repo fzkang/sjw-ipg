@@ -1,0 +1,12 @@
+{
+  "name": "sjw-ipg",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "typecheck": "pnpm --filter web typecheck",
+    "test:web": "pnpm --filter web test",
+    "db:push": "pnpm --filter web db:push",
+    "db:seed": "pnpm --filter web db:seed"
+  }
+}
